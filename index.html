@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f6f4ef" />
+  <meta name="description" content="Discover highly rated local hotels in Indore, compare guest ratings and estimated rates, and get directions or call to book." />
+  <title>Indore Stays — Local hotels, thoughtfully found</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="Indore Stays home"><span class="brand-mark">i</span><span>indore<span class="brand-light">stays</span></span></a>
+    <nav class="topnav" aria-label="Main navigation"><a href="#stays">Explore stays</a><a href="#about">About this guide</a></nav>
+    <a class="nav-cta" href="#stays">Find a stay <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-dot"></span> YOUR LOCAL GUIDE TO INDORE</div>
+        <h1>Good stays.<br><em>Right around</em> the corner.</h1>
+        <p class="hero-intro">A handpicked guide to well-rated independent hotels in Indore. Compare the essentials, then connect with the property directly.</p>
+        <a class="hero-link" href="#stays">Explore the collection <span>↓</span></a>
+      </div>
+      <div class="hero-art" aria-label="Illustration of Indore city at sunset" role="img">
+        <div class="sun"></div><div class="art-label"><span>22°43' N&nbsp; 75°51' E</span><strong>INDORE, MADHYA PRADESH</strong></div>
+        <div class="city-silhouette"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="art-caption">A city with a place<br>for everyone.</div>
+      </div>
+      <div class="hero-bottom"><span>01 — 05</span><span>LOCAL FAVOURITES, EASY TO FIND</span><span>SCROLL TO DISCOVER&nbsp; ↓</span></div>
+    </section>
+
+    <section class="collection" id="stays">
+      <div class="section-heading">
+        <div><div class="eyebrow">THE SHORTLIST</div><h2>Stays worth knowing.</h2></div>
+        <p>Five local favourites, each with a little<br class="desktop-only"> something different to offer.</p>
+      </div>
+      <div class="toolbar">
+        <label class="search-box"><span class="search-icon" aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Search by hotel or neighbourhood" aria-label="Search hotels" /><kbd>⌘ K</kbd></label>
+        <div class="toolbar-right"><span class="results-count"><b id="result-count">05</b> PLACES</span><label class="sort-label" for="sort">SORT BY</label><select id="sort" aria-label="Sort hotels"><option value="recommended">Recommended</option><option value="rating">Top rated</option><option value="price">Lowest estimate</option></select></div>
+      </div>
+      <div class="hotel-grid" id="hotel-grid" aria-live="polite"></div>
+      <div id="empty-state" class="empty-state" hidden>No stays match that search. Try another name or area.</div>
+      <div class="source-note"><span class="note-mark">i</span><p>Ratings and prices are indicative details from the supplied listing information and may change. Please confirm availability, room rates, and amenities directly with the hotel before booking.</p></div>
+    </section>
+
+    <section class="local-note" id="about">
+      <div class="note-index">A NOTE FROM US<br>01 / LOCAL GUIDE</div>
+      <div class="local-note-copy"><div class="eyebrow">A MORE PERSONAL WAY TO BOOK</div><h2>Find your place.<br><em>Make it your own.</em></h2><p>Skip the endless tabs. We've gathered a few of Indore's well-reviewed local stays in one place, with the practical details you need to plan your next visit.</p></div>
+      <div class="note-stat"><span>5</span><p>independent<br>local stays</p><div class="stat-rule"></div><small>INDORE, INDIA</small></div>
+    </section>
+    <footer><a class="brand footer-brand" href="#top"><span class="brand-mark">i</span><span>indore<span class="brand-light">stays</span></span></a><span>Made for finding your next Indore stay.</span><a href="#top">BACK TO TOP ↑</a></footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
